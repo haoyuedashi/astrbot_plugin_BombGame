@@ -1,0 +1,65 @@
+{
+  "min_range": {
+    "description": "数字范围最小值",
+    "type": "int",
+    "default": 0
+  },
+  "max_range": {
+    "description": "数字范围最大值",
+    "type": "int",
+    "default": 1000
+  },
+  "min_players": {
+    "description": "开始游戏的最少人数",
+    "type": "int",
+    "default": 2
+  },
+  "max_players": {
+    "description": "游戏的最大人数",
+    "type": "int",
+    "default": 12
+  },
+  "timeout_minutes": {
+    "description": "游戏总超时时间（分钟），超时后公布答案",
+    "type": "int",
+    "default": 10
+  },
+  "turn_timeout_seconds": {
+    "description": "单个玩家回合超时时间（秒），超时发临时会话提醒",
+    "type": "int",
+    "default": 30
+  },
+  "skip_timeout_seconds": {
+    "description": "临时会话提醒后再超时跳过的时间（秒）",
+    "type": "int",
+    "default": 30
+  },
+  "admin_ids": {
+    "description": "管理员QQ号列表，可强制结束游戏",
+    "type": "list",
+    "default": [
+      "3116519472",
+      "137277043"
+    ],
+    "items": {
+      "type": "string"
+    }
+  },
+  "punish_texts": {
+    "description": "踩雷后的随机惩罚文案",
+    "type": "list",
+    "default": [
+      "💥 BOOM！你踩雷了！炸得粉身碎骨！",
+      "🎉 恭喜中奖，今晚请客！",
+      "💣 踩雷成功！表演一个才艺吧！",
+      "🔥 你已被炸飞！手气真差...",
+      "☠️ 雷神降临，就是你了！",
+      "🤡 恭喜你成为本局幸运儿！",
+      "💀 你被炸成了烟花，真好看~",
+      "🎪 请表演一个节目给大家看！"
+    ],
+    "items": {
+      "type": "string"
+    }
+  }
+}

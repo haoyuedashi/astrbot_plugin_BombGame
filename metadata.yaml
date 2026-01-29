@@ -1,0 +1,5 @@
+name: astrbot_plugin_BombGame
+repo: ""
+version: "1.0.0"
+author: "haoyuedashi"
+desc: 数字踩雷游戏 - 群友互动猜数字小游戏，支持轮流点名、临时会话提醒、踩雷排行榜
