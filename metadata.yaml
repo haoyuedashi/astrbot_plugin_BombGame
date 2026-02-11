@@ -1,5 +1,5 @@
 name: astrbot_plugin_BombGame
-repo: ""
-version: "1.0.0"
-author: "haoyuedashi"
-desc: 数字踩雷游戏 - 群友互动猜数字小游戏，支持轮流点名、临时会话提醒、踩雷排行榜
+desc: 数字炸弹游戏插件 - 群内互动猜数字，支持多群独立游戏、轮流点名、超时临时会话提醒及 HTML 精美排行榜
+version: 1.0.0
+author: haoyuedashi
+repo: https://github.com/haoyuedashi/astrbot_plugin_BombGame
